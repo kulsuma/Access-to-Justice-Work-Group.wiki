@@ -31,11 +31,11 @@ Two day hackathon.
 Collaboration between Community Justice Project (CJP) of Florida Legal Services, Bertha Justice Institute for Constitutional Rights, Bertha Foundation, Thoughtworks, PowerUCenter, MWC, New Vision Taxi Drivers Association, We Count, Dream Defenders, MiamiWhereby.US, the Lab Miami, Clandestino Pub, Kind Bars, The Wholly Kitchen)
 
 
-About the Hack
-Hackable Challenges
-Ideas!
+<a href="http://www.justicehack.com/about/">About the Hack</a>
+<a href="http://www.justicehack.com/challenges/">Hackable Challenges</a>
+Ideas! -- <a href="http://www.justicehack.com/taxi-drivers/">taxi cabs</a>
 In the Media
-Contact Us
+<a href="http://www.justicehack.com/contact-us/">Contact Us</a>
 
 The JusticeHack tackled some of the toughest issues facing Miami, issues that grassroots community groups have been confronting and organizing around for years.  It is the work of groups like the <a href="http://www.miamiworkerscenter.org/">Miami Workers Center</a>, <a href="http://www.poweru.org/">Power U Center for Social Change</a>, the <a href="http://www.dreamdefenders.org/">Dream Defenders</a>, New Vision Taxi Drivers Association and <a href="http://www.we-count.org/">WeCount!</a> that provided the basis for the challenges we presented to the participants to problem solve around.  Click on the photos below to learn more about the specific challenges and the ideas generated around them.  If you are interested in supporting any of the ideas, be sure to sign up using the link at the bottom of the page. 
 
