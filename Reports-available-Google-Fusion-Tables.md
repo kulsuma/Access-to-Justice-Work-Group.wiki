@@ -9,11 +9,9 @@ https://www.google.com/fusiontables/DataSource?docid=1T2f8s_52J0K82ZCfhKFROOekYM
 Doc & ANOV #
 https://www.google.com/fusiontables/DataSource?docid=1T1uO4iCjVUps7Ihzc2_avzW2ZGCZR6ciF7IG3lHt#rows:id=1
 
-Violations_Report1
-https://www.google.com/fusiontables/DataSource?docid=1An33ZqdkTpqMM1UjNy1cW0QDfAUhR0Hdtad0vkpJ#rows:id=1
+Violations_Report
+https://www.google.com/fusiontables/data?docid=1An33ZqdkTpqMM1UjNy1cW0QDfAUhR0Hdtad0vkpJ#rows:id=1
 
-Violations_Report2
-https://www.google.com/fusiontables/DataSource?docid=1xRbOzkmHlzUn5_tSAyVqvyg8YH9y_vL2F9FjIMXC#rows:id=1
 
 Taxi Medallion Holders_Summary - Sheet
 https://www.google.com/fusiontables/DataSource?docid=1UCyBNGAL7544gB8Se2QaPwRWRmsSZ0c5aeD2m6hJ#rows:id=1
